@@ -26,19 +26,19 @@ O projeto analisa os pedidos entregues pela Olist entre janeiro de 2017 e agosto
 
 Acompanhamento do faturamento, da evolução mensal das vendas, dos principais estados e das categorias com maior participação na receita.
 
-![Visão Geral](images/visao-geral.png)
+![Visão Geral](Imagens/visao-geral.png)
 
 ### 2. Produtos e Categorias
 
 Análise do ranking de categorias, do ticket médio e do crescimento das 15 categorias com maior faturamento, comparando janeiro a agosto de 2017 e de 2018.
 
-![Produtos e Categorias](images/produtos-e-categorias.png)
+![Produtos e Categorias](Imagens/produtos_e-categorias.png)
 
 ### 3. Logística e Satisfação
 
 Comparação de prazos de entrega, percentual de entregas no prazo, peso do frete por estado, ticket médio regional e notas de avaliação de pedidos entregues no prazo ou com atraso.
 
-![Logística e Satisfação](images/logistica-e-satisfacao.png)
+![Logística e Satisfação](Imagens/logistica_e_satisfacao.png)
 
 #### Critério de classificação do frete
 
@@ -168,10 +168,10 @@ Para atualizar os dados, obtenha os arquivos CSV na fonte original e ajuste as c
 olist-dashboard-vendas/
 ├── README.md
 ├── olist-dashboard-vendas.pbix
-└── images/
+└── Imagens/
     ├── visao-geral.png
-    ├── produtos-e-categorias.png
-    └── logistica-e-satisfacao.png
+    ├── produtos_e-categorias.png
+    └── logistica_e_satisfacao.png
 ```
 
 ## Próximas etapas
